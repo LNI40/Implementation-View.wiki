@@ -21,4 +21,4 @@ To cross-check against the functional view definitions, the sequence diagrams cr
 In order to avoid compatibility issues in the future, encoding version information into the URL addressing the API endpoints shall be avoided. Instead a specific base endpoint shall return the version information of the current implementation.
 ## Asset Adressing  
 Asset addressing is depending on the **Discovery and Directory Service** and should be mapped to standardized identification properties.
-Asset adressing for hardware assets as defined in AAS. It is highly recommended to use an URI-based addressing scheme according to [IEC 61406](https://webstore.iec.ch/publication/67673), which "specifies minimum requirements for a globally unique identification of physical objects which also constitutes a link to its related digital information".
+Asset adressing for hardware assets as defined in AAS.
