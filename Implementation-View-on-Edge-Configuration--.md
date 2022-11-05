@@ -1,9 +1,0 @@
-## Methodological Approach
-In order to derive implementation specifications, the functional requirements identified in the Functional View document [4] are systematically analyzed and formal interface specifications for procedure- and event-based interactions between the architectural components provided that can be directly imple-mented on suitable IT relevant protocols like HTTP, MQTT or OPC UA. The formal specification shall be provided in form of JSON-based REST-API data models, objects and semantics.
-To reduce the number of REST-API definitions, Field and Edge Devices are considered as a single class of devices whenever possible. For example, in the case of device parameter retrieval, the inter-face for a Field Device is identical to that of an Edge Device. 
-To cross-check against the functional view definitions, the sequence diagrams created there are very helpful. For every activity that is started for an object instance in the sequence diagrams, a correspond-ing interface description must be available in this implementation view.
-## Versioning of the API
-In order to avoid compatibility issues in the future, encoding version information into the URLs address-ing the API endpoints shall be avoided. Instead a specific base endpoint shall return the version infor-mation of the current implementation.
-## Asset Adressing  
-Asset addressing is depending on the **Discovery and Directory Service** and should be mapped to standardized identification properties.
-Asset adressing for hardware assets as defined in AAS. It is highly recommended to use an URI-based addressing scheme according to [IEC 61406](https://webstore.iec.ch/publication/67673), which "specifies minimum requirements for a globally unique identification of physical objects which also constitutes a link to its related digital information".
